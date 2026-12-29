@@ -1,0 +1,16 @@
+{
+  "name": "gofig",
+  "displayName": "Go Fig",
+  "version": "1.0.3",
+  "description": "Ask questions about your data, and build and run dashboards and flows, in Go Fig from Claude.",
+  "author": {
+    "name": "Go Fig",
+    "email": "support@gofig.ai",
+    "url": "https://gofig.ai"
+  },
+  "homepage": "https://gofig.ai",
+  "license": "MIT",
+  "icon": "./go-fig-connector-icon.png",
+  "privacyPolicyUrl": "https://gofig.ai/privacy/",
+  "keywords": ["business intelligence", "analytics", "dashboards", "sql", "crm", "accounting"]
+}
