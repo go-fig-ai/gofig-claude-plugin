@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gofig": {
+      "type": "http",
+      "url": "https://app.gofig.ai/api/mcp/http/"
+    }
+  }
+}
